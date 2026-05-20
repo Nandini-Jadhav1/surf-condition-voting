@@ -1,0 +1,10 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["package.json", "**/package.json"],
+      "url": "./.vscode/package.schema.json"
+    }
+  ],
+  "json.schemaDownload.enable": false,
+  "git.ignoreLimitWarning": true
+}
